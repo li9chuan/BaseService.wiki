@@ -51,7 +51,7 @@ end
 ```
 function MsgRoom:Init()
     self._EventRegister = EventRegister.new();
-    self._EventRegister:RegisterEvent( "ER",                self, self.CBEnterRoom );
+    self._EventRegister:RegisterEvent( "ER",    self, self.CBEnterRoom );
 end
 
 function MsgRoom:CBEnterRoom( fes_sid, msg_enter_room )
