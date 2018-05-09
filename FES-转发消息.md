@@ -1,3 +1,4 @@
+玩家认证通过后，再接收的消息可以通过配置，自动路由到指定服务器。
 
 ### 1.msg.xml
 
@@ -11,11 +12,11 @@
     name         消息名字 (key)
     sendto       需要转发到的服务器，可填多个  sendto="PLS EGS PDS"
     format       转发消息结构 :
-        			UID   : 使用userid填充。
-        			JSON  : 
-        			proto消息：填写protobuf定义的名字。
-        			基础数据类型：f(float) d(double) b(bool) s(string)
-                                  s8 s16 s32 s64 u8 u16 u32 u64
+        	   UID   : 使用userid填充。
+        	   JSON  : 
+        	   proto消息  ：填写protobuf定义的名字。
+                   基础数据类型：f(float) d(double) b(bool) s(string)
+                               s8 s16 s32 s64 u8 u16 u32 u64
     						
     description  消息描述，可用作打印log。
 -->
