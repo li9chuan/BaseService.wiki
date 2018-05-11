@@ -17,7 +17,7 @@ CMake 用于构建工程：  cmake-3.10.2-win64-x64.msi
 #### 2.目录结构
 
 ```
-BaseService\code           源码目录
+BaseService\code           源码目录 （https://github.com/li9chuan/BaseService）
 BaseService\build          构建工程后的VS工程目录 （新建）
 BaseService\external       第三方库     （解压1中依赖库所得）
 ```
